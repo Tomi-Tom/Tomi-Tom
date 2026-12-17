@@ -42,10 +42,19 @@ I enjoy working across the entire product lifecycle, from understanding user nee
   ![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
   ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
   ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+  ![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-A960FF?style=for-the-badge&logo=materialdesign&logoColor=white)
+  ![Design Systems](https://img.shields.io/badge/Design_Systems-6E40C9?style=for-the-badge&logo=storybook&logoColor=white)
+  ![Responsive Design](https://img.shields.io/badge/Responsive_Design-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)
 
   **Backend & Other Languages**
 
   ![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+  ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+  ![Databases](https://img.shields.io/badge/Database_Design-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
   ![C](https://img.shields.io/badge/C-2370ED?style=for-the-badge&logo=c&logoColor=white)
   ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
   ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
@@ -66,6 +75,11 @@ I enjoy working across the entire product lifecycle, from understanding user nee
   ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
   ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
   ![Obsidian](https://img.shields.io/badge/Obsidian-4D3CA6?style=for-the-badge&logo=obsidian&logoColor=white)
+  ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+  ![Unit Tests](https://img.shields.io/badge/Unit_Tests-99425B?style=for-the-badge&logo=jest&logoColor=white)
+  ![Agile / Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+  ![Claude](https://img.shields.io/badge/Claude_Agentic_Workflows-D97757?style=for-the-badge&logo=claude&logoColor=white)
+  ![R&D & Prototyping](https://img.shields.io/badge/R%26D_%26_Prototyping-F59E0B?style=for-the-badge&logo=lightning&logoColor=white)
 
 </div>
 
