@@ -89,18 +89,20 @@ I enjoy working across the entire product lifecycle, from understanding user nee
 
 <div align="center">
 
-  <a href="https://github.com/Tomi-Tom">
+  <img src="assets/github-stats.svg" width="100%" alt="GitHub activity dashboard: contributions, commits, pull requests, repositories, contribution calendar, highlights, languages and monthly contributions. Updated daily." />
 
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Tomi-Tom&show_icons=true&count_private=true&theme=radical&border_radius=10&hide_border=true&bg_color=0D1117"/>
-  <img width="41%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tomi-Tom&theme=radical&layout=compact&langs_count=8&border_radius=10&hide_border=true&bg_color=0D1117"/>
+</div>
 
-  </a>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-  <br/>
+## 🚀 Featured Projects
 
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Tomi-Tom&theme=radical&hide_border=true&background=0D1117&ring=A960FF&fire=A960FF&currStreakLabel=A960FF)](https://github.com/Tomi-Tom)
+<div align="center">
 
-  [![GitHub Trophy](https://github-profile-trophy.screw-hand.vercel.app/?username=Tomi-Tom&row=1&theme=radical&no-bg=true&no-frame=true)](https://github.com/Tomi-Tom)
+  <a href="https://github.com/Tomi-Tom/RythmoCreate"><img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Tomi-Tom&repo=RythmoCreate&hide_border=true&border_radius=8&bg_color=161B22&title_color=A960FF&icon_color=FE428E&text_color=C9D1D9" alt="RythmoCreate"/></a>
+  <a href="https://github.com/Tomi-Tom/diffsweep"><img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Tomi-Tom&repo=diffsweep&hide_border=true&border_radius=8&bg_color=161B22&title_color=A960FF&icon_color=FE428E&text_color=C9D1D9" alt="diffsweep"/></a>
+  <a href="https://github.com/Tomi-Tom/depgraph"><img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Tomi-Tom&repo=depgraph&hide_border=true&border_radius=8&bg_color=161B22&title_color=A960FF&icon_color=FE428E&text_color=C9D1D9" alt="depgraph"/></a>
+  <a href="https://github.com/Tomi-Tom/frontward"><img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Tomi-Tom&repo=frontward&hide_border=true&border_radius=8&bg_color=161B22&title_color=A960FF&icon_color=FE428E&text_color=C9D1D9" alt="frontward"/></a>
 
 </div>
 
