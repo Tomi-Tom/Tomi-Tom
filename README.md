@@ -102,13 +102,18 @@ I enjoy working across the entire product lifecycle, from understanding user nee
 
   [![GitHub Trophy](https://github-profile-trophy.screw-hand.vercel.app/?username=Tomi-Tom&row=1&theme=radical&no-bg=true&no-frame=true)](https://github.com/Tomi-Tom)
 
-  [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Tomi-Tom&theme=redical&hide_border=true&bg_color=0D1117&line=A960FF&point=FFFFFF&area=true&area_color=A960FF)](https://github.com/Tomi-Tom)
-
 </div>
 
-<!-- Snake animation -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## 🤖 How I Work
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tomi-Tom/Tomi-Tom/output/github-snake-dark.svg" alt="Snake animation" />
+
+  <img src="assets/agentic-workflow.svg" width="100%" alt="Pixel-art animation of an agentic workflow: the developer writes the brief, an orchestrator agent splits it between UI, API and tests agents that build in parallel, the developer reviews each diff and sends a fix back, then approves and ships." />
+
+  <sub>AI agents do the heavy lifting, I stay in the loop: I write the brief, review every diff, steer the fixes and decide what ships.</sub>
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
